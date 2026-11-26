@@ -1,7 +1,8 @@
+
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
-                             http://maven.apache.org/xsd/maven-4.0.0.xsd">
+         http://maven.apache.org/xsd/maven-4.0.0.xsd">
 
     <modelVersion>4.0.0</modelVersion>
 
@@ -12,7 +13,7 @@
 
     <name>Tukaram SonarQube Project</name>
     <description>Sample Maven project integrated with Jenkins, SonarQube, and Nexus</description>
-    <url>http://13.203.18.114:8081/</url>
+    <url>http://54.253.73.22:8081/</url>
 
     <properties>
         <maven.compiler.source>17</maven.compiler.source>
@@ -32,18 +33,16 @@
     <distributionManagement>
         <repository>
             <id>nexus</id>
-            <url>http://13.203.18.114:8081/repository/maven-releases/</url>
+            <url>http://54.253.73.22:8081/repository/maven-releases/</url>
         </repository>
         <snapshotRepository>
             <id>nexus</id>
-            <url>http://13.203.18.114:8081/repository/maven-snapshots/</url>
+            <url>http://54.253.73.22:8081/repository/maven-snapshots/</url>
         </snapshotRepository>
     </distributionManagement>
 
     <build>
         <plugins>
-
-            <!-- Maven Compiler Plugin -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
@@ -53,20 +52,17 @@
                 </configuration>
             </plugin>
 
-            <!-- Maven Surefire Plugin -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-surefire-plugin</artifactId>
                 <version>3.2.5</version>
             </plugin>
 
-            <!-- Updated SonarQube Scanner Plugin -->
             <plugin>
                 <groupId>org.sonarsource.scanner.maven</groupId>
                 <artifactId>sonar-maven-plugin</artifactId>
                 <version>5.2.0.4988</version>
             </plugin>
-
         </plugins>
     </build>
 
